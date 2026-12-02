@@ -11,3 +11,10 @@ Then on GitHub create an empty repository called branch-demo (+ → New reposito
 
 git remote add origin git@github.com:yourusername/branch-demo.git
 git push -u origin main
+
+# Example: make a commit on a branch.
+
+git checkout new-feature
+echo "new feature code" > feature.py
+git add feature.py
+git commit -m "Add new feature code"
